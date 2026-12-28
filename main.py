@@ -4,9 +4,9 @@
 import os
 
 LINE = (
-    "Kate Bush's 'Running Up That Hill' has looped 412 times on my "
-    "6:40 a.m. train to work; I still brace for the Fairlight synth "
-    "swell at 0:47, like a wave deciding whether to break."
+    "Fleetwood Mac's 'Dreams' has looped 637 times on my 11 p.m. "
+    "walks around the block; at 0:31 I still slow my steps for "
+    "Mick Fleetwood's soft fill, like a door closing gently behind me."
 )
 
 
